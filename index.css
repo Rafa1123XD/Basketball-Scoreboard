@@ -1,0 +1,61 @@
+@font-face {
+    src: url(/Fonts/CursedTimerUlil-Aznm.ttf);
+    font-family: scoreFont;
+}
+
+body {
+    margin: 0;
+    background-color: #1B244A;
+    color: white;
+
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+.teamName {
+    margin-top: 60px;
+    margin-bottom: 20px;
+    width: 150px;
+    height: 36px;
+    font-size: 40px;
+}
+
+.scoreBg {
+    background-color: #080001;
+    width: 155px;
+    height: 120px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.scoreScreen {
+    font-family: scoreFont;
+    font-size: 90px;
+    color: #F94F6D;
+    padding: 16px 8px;
+    margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.scoreButtons {
+    display: flex;
+    justify-content: space-around;
+}
+
+.scoreBtn {
+    height: auto;
+    width: auto;
+    color: #9AABD8;
+    font-family: scoreFont;
+    background-color: #1B244A;
+    padding: 10px 10px;
+    border: 1px solid #9AABD8;
+    border-radius: 5px;
+}
+
+.glowup {
+    text-shadow: 0 0 8px white ;
+}
